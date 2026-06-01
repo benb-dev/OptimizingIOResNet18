@@ -1,0 +1,27 @@
+# Model weights (except final)
+*.pth
+!damage_model_final.pth
+
+# Dataset cache and metadata pickles
+*.pkl
+
+# Extracted patch data
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Outputs
+*.png
+confusion_matrix*.png
+
+# OS
+.DS_Store
+Thumbs.db
